@@ -1,0 +1,42 @@
+.timeline{
+    background:#07131f;
+    padding:120px 10%;
+    text-align:center;
+}
+
+.timeline h2{
+    color:#FFD166;
+    margin-bottom:60px;
+    font-size:2.5rem;
+}
+
+.items{
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+}
+
+.item{
+    width:100%;
+    max-width:700px;
+    margin:auto;
+
+    padding:25px;
+
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:20px;
+
+    backdrop-filter:blur(10px);
+    text-align:left;
+}
+
+.item h3{
+    color:#FFD166;
+    margin-bottom:10px;
+}
+
+.item p{
+    color:#E6EDF5;
+    line-height:1.6;
+}

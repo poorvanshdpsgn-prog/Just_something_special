@@ -1,0 +1,57 @@
+.hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:40px;
+
+    background:linear-gradient(
+        180deg,
+        #07131F,
+        #0F2742
+    );
+
+}
+
+.hero h1{
+
+    font-size:4rem;
+
+    color:#FFD166;
+
+}
+
+.hero p{
+
+    font-size:1.4rem;
+
+    line-height:2;
+
+    color:#E6EDF5;
+
+}
+
+.btn{
+
+    padding:16px 36px;
+
+    border-radius:40px;
+
+    background:#4EA8DE;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+    background:#3795c8;
+
+}
